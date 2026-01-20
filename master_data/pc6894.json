@@ -1,0 +1,33 @@
+[
+        {
+            "searchValue": null,
+            "params": {},
+            "createBy": "1",
+            "createByName": null,
+            "createDate": "2023-12-28 08:53:09",
+            "updateBy": null,
+            "updateByName": null,
+            "updateDate": null,
+            "remark": null,
+            "sn": 0,
+            "projectCatalogStdId": "8500000000006984",
+            "pcName": "城市轨道交通工程",
+            "parentProjectCatalogStd": "-1",
+            "onePcName": null,
+            "twoPcName": null,
+            "threePcName": null,
+            "fourPcName": null,
+            "fivePcName": null,
+            "pcCode": "10110005",
+            "qtyUnits": null,
+            "pcType": "10010001",
+            "projectType": "10110005",
+            "majorType": null,
+            "isLeaf": "10020002",
+            "dr": "0",
+            "ts": "2023-12-28T09:00:01.224+08:00",
+            "projectCatalogStdIds": null,
+            "hasChildren": true,
+            "children": []
+        }
+    ]
